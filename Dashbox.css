@@ -1,0 +1,182 @@
+/* #navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    background-color: aqua;
+    width: 150px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: grey;
+
+}
+a:hover{
+ color: red;
+}
+body{
+    background-image: url(mat-kilkeary-y3AuJts5x1Y-unsplash.jpg);
+    background-size: cover;
+
+}
+#logo {
+    background-image:url(Cars.com__1_-removebg-preview.png) ;
+    background-size: cover;
+
+}
+#container {
+    position: relative;
+    top: 20px;
+    left: 50px;
+    height: 600px;
+    width: 1250px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.2); 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px); 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+h3 {
+    font-size: 50px;
+    color: black;
+}
+#box1 {
+    background-color: black;
+    height: 100px;
+    width: 100px;
+
+} */
+ /* Body Background */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: url("mat-kilkeary-y3AuJts5x1Y-unsplash.jpg") no-repeat center/cover;
+  display: flex;
+}
+
+/* Dashboard Layout */
+.dashboard {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.2);
+}
+
+.sidebar h2 {
+  color: black;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 16px;
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  background: rgba(0, 0, 0, 0.245);
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.profile {
+  font-weight: bold;
+}
+
+/* Cards Section */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  padding: 20px;
+  border-radius: 12px;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Content Section */
+.content {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  padding: 20px;
+  border-radius: 12px;
+  color: #000000;
+}
+
+.content h2 {
+  margin-top: 0;
+}
+
+.content ul {
+  padding-left: 20px;
+}
+#logo {
+    background-image: url(Cars.com__1_-removebg-preview.png);
+    width: 150px;
+    height: 150px;
+    background-size: cover;
+    margin-left: -12px;
+}
+#sidefonts:hover {
+    color: red;
+}
