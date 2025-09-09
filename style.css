@@ -1,0 +1,68 @@
+body {
+    background-image: url(mat-kilkeary-y3AuJts5x1Y-unsplash.jpg);
+    background-size: cover;
+    place-items: center;
+}
+#container {
+    position: absolute;
+    top: 100px;
+    border-radius: 20px;
+    height: 550px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.2); 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px); 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+input {
+    width: 250px;
+    border-radius: 20px;
+    color: pink;
+    padding: 10px 50px 10px 10px;
+    background: rgba(255, 255, 255, 0.2); 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px); 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+#Password {
+    margin-bottom: 150px;
+}
+#logo {
+    background-image: url(Cars.com__1_-removebg-preview.png);
+    height: 300px;
+    width: 300px;
+    background-size: cover;
+    padding-bottom: 10px;
+    justify-self: center;
+}
+
+button {
+    width: 200px;
+    padding: 10px 10px 10px 10px;
+    border-radius: 12px;
+     background: rgba(255, 255, 255, 0.2); 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px); 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    text-align: center;
+
+}
+button:hover {
+    background-color: aliceblue;
+}
+button:active
+{
+    background-color: #00000044;
+}
+input:hover {
+    background-color: aliceblue;
+}
