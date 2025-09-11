@@ -136,6 +136,7 @@ body {
   font-weight: bold;
 }
 
+
 /* Cards Section */
 .cards {
   display: flex;
@@ -170,12 +171,31 @@ body {
 .content ul {
   padding-left: 20px;
 }
+#one:hover{
+    transform: scale(1.1);
+    transition: all 1s;
+    
+}
+#two:hover{
+    transform: scale(1.1);
+    transition: all 1s;
+    
+}
+#three:hover{
+    transform: scale(1.1);
+    transition: all 1s;
+    
+}
 #logo {
     background-image: url(Cars.com__1_-removebg-preview.png);
     width: 150px;
     height: 150px;
     background-size: cover;
     margin-left: -12px;
+}
+#logo:hover{
+    transform: translate(35px);
+    transition-duration: 2s;
 }
 #sidefonts:hover {
     color: red;
